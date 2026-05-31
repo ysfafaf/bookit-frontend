@@ -73,7 +73,7 @@ const todayConfirmed = computed(() =>
         </div>
         <div v-if="r.description"
           style="margin-top:12px;padding:8px 12px;background:#F5F5F4;border-radius:8px;font-size:12px;color:#78716C;">
-          📝 {{ r.description }}
+           {{ r.description }}
         </div>
       </div>
     </div>
